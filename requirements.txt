@@ -4,3 +4,4 @@ plotly
 pytesseract
 pillow
 opencv-python
+cohere

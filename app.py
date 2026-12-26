@@ -423,13 +423,12 @@ def _get_cohere_client():
     except ImportError:
         return None
 
-    api_key = "ip0Akdzfw6004D9q9PwKZkWrd4MrooIlARPSBFiL"
+    api_key = st.secrets.get("COHERE_API_KEY", "")
 
     if not api_key:
         return None
 
     return cohere.ClientV2(api_key=api_key)
-
 
 
 def _extract_cohere_text(response):
